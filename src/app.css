@@ -1,0 +1,24 @@
+@import "allo-font";
+@import "katex/dist/katex.css";
+@import "@fumapress/astro/css/default.css";
+@import "@fumapress/blog/css/preset.css";
+
+@theme {
+  --default-font-family: "Allo", system-ui, sans-serif;
+}
+
+/* Pele diagrams follow the site theme and font. */
+.pele {
+  --pele-bg: var(--color-fd-background);
+  --pele-fg: var(--color-fd-foreground);
+  --pele-fg-on-light: var(--color-fd-foreground);
+  --pele-fg-on-dark: var(--color-fd-background);
+  --pele-muted: var(--color-fd-muted-foreground);
+  --pele-line: var(--color-fd-foreground);
+  --pele-surface: var(--color-fd-card);
+  --pele-surface-alt: var(--color-fd-muted);
+  --pele-border: var(--color-fd-border);
+  --pele-accent: var(--color-fd-primary);
+  --pele-font: "Allo", system-ui, sans-serif;
+  --pele-font-mono: ui-monospace, monospace;
+}

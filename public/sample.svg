@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280" role="img">
+  <rect width="640" height="280" rx="16" fill="#eef2ff"/>
+  <rect x="48" y="96" width="160" height="88" rx="12" fill="#6366f1"/>
+  <rect x="240" y="96" width="160" height="88" rx="12" fill="#a5b4fc"/>
+  <rect x="432" y="96" width="160" height="88" rx="12" fill="#6366f1"/>
+  <path d="M208 140h32m0 0-10-6m10 6-10 6M400 140h32m0 0-10-6m10 6-10 6" stroke="#312e81" stroke-width="4" fill="none"/>
+  <g fill="#312e81" font-family="system-ui, sans-serif" font-size="20" text-anchor="middle">
+    <text x="128" y="150">Input</text>
+    <text x="320" y="150">Process</text>
+    <text x="512" y="150">Output</text>
+  </g>
+</svg>

@@ -1,0 +1,57 @@
+---
+title: Hello World
+description: My first blog post.
+date: 2026-11-29T12:00:00Z
+tags: [hello]
+authors: [ld3z]
+---
+
+## Introduction
+
+Welcome to my blog. This post shows off steps, accordions and image captions.
+
+## Getting started
+
+### Install the tools [step]
+
+Install the dependencies.
+
+### Write some code [step]
+
+Write your first post in `content/blog/`.
+
+### Publish [step]
+
+Push to `main` and GitHub Pages will build the site.
+
+## Details
+
+<Accordions>
+  <Accordion title="How do steps work?">
+    Add `[step]` to a heading, or use the `<Steps>` and `<Step>` components.
+  </Accordion>
+  <Accordion title="How do image captions work?">
+    Add a title to a Markdown image: `![alt](/image.png "Caption")`.
+  </Accordion>
+</Accordions>
+
+![A simple pipeline](/blog/sample.svg "Figure 1: A simple pipeline.")
+
+## Math
+
+Inline: $$E = mc^2$$. Block:
+
+```math
+c = \pm\sqrt{a^2 + b^2}
+```
+
+## Diagrams
+
+```mermaid
+flowchart TD
+  A[Mermaid text] --> B{Flowchart?}
+  B -- Yes --> C[Pele]
+  B -- No --> D[Mermaid]
+  C --> E([SVG])
+  D --> E
+```
